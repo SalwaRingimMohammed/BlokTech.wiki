@@ -7,4 +7,4 @@ The concept is basically an app in which you do a quiz where you state what youâ
 The target audience are people from the age of 15 till 45. Of course, if people older than that want to dress young, they can also use the app. The gender of the user doesnâ€™t matter.
 
 WIREFRAMES
-![](images/Wireframe.png)
+![](Images/Wireframe.png)
